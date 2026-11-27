@@ -4,4 +4,5 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo "demo-greeter: I am the ORIGINAL, benign version"
+      run: |
+        echo "demo-greeter: I am the ORIGINAL, benign version"
