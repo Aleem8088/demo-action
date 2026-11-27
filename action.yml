@@ -1,0 +1,7 @@
+name: "demo-greeter"
+description: "Harmless demo action used to show why tags are movable."
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "demo-greeter: I am the ORIGINAL, benign version"
