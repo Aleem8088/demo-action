@@ -5,4 +5,4 @@ runs:
   steps:
     - shell: bash
       run: |
-        echo "demo-greeter: I am the ORIGINAL, benign version"
+        echo "demo-greeter: I am DIFFERENT code. The tag v1 was moved, the workflow file did not change"
